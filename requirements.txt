@@ -1,0 +1,4 @@
+openai
+python-docx
+docx2txt
+python-dotenv
